@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;505;600;700&family=JetBrains+Mono:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@505;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Geometric Balance Theme Colors */
+  --color-geom-bg: #FDFBFF;
+  --color-geom-neutral: #1C1B1F;
+  --color-geom-aside: #F3F3FA;
+  --color-geom-border: #E6E1E5;
+  --color-geom-border-dark: #CAC4D0;
+  --color-geom-primary: #6750A4;
+  --color-geom-accent: #EADDFF;
+  --color-geom-dark: #21005D;
+  --color-geom-gray: #49454F;
+  --color-geom-panel: #F7F2FA;
+}
+
+@variant dark (&:where(.dark, .dark *));
+
+.dark {
+  --color-geom-bg: #141218;
+  --color-geom-neutral: #E6E1E5;
+  --color-geom-aside: #1D1B20;
+  --color-geom-border: #49454F;
+  --color-geom-border-dark: #CAC4D0;
+  --color-geom-primary: #D0BCFF;
+  --color-geom-accent: #381E72;
+  --color-geom-dark: #EADDFF;
+  --color-geom-gray: #938F99;
+  --color-geom-panel: #211F26;
+}
+
+/* Custom subtle scrollbar layout styles */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.2);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.4);
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 15s linear infinite;
+}

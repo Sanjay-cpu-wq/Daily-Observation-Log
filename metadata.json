@@ -1,0 +1,6 @@
+{
+  "name": "Daily Observation Log",
+  "description": "A comprehensive tracking app for daily study progress, exercise, habits, and self-ratings with rich analytics and history logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
